@@ -1,5 +1,7 @@
 <?php
 
+use Hashids\Hashids;
+
 return [
     /**
      * If you wish to globally redefine the default alphabet you may do so below. If set to
@@ -11,7 +13,7 @@ return [
      * The default alphabet choice only includes capital letters, that is to prevent
      * possible issues with case-insensitive collations in databases.
      *
-     * @see \Hashids\Hashids::__construct
+     * @see Hashids::__construct
      */
     'alphabet' => 'ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890',
 
@@ -19,7 +21,7 @@ return [
      * If you wish to globally redefine the default salt you may do so below. If set to
      * null, then the default value defined in the Hashids library is used.
      *
-     * @see \Hashids\Hashids::__construct
+     * @see Hashids::__construct
      */
     'salt' => null,
 
@@ -31,7 +33,7 @@ return [
      * you specify, for example, 5 the resulting hash id can have length of 5 characters
      * or more.
      *
-     * @see \Hashids\Hashids::__construct
+     * @see Hashids::__construct
      */
     'min_length' => null,
 ];
